@@ -1,0 +1,75 @@
+---
+import { getCollection } from 'astro:content';
+import Base from '../layouts/Base.astro';
+import { site } from '../data/site';
+import { fmtDate, readingMinutes } from '../lib/format';
+
+const all = (await getCollection('posts', ({ data }) => !data.draft)).sort(
+  (a, b) => b.data.date.valueOf() - a.data.date.valueOf(),
+);
+const [featured, ...rest] = all;
+---
+
+<Base image={featured?.data.cover}>
+  <section class="hero">
+    <div class="hero-eyebrow">Daily AI Notes · 每日更新</div>
+    <h1>每天一篇，关于 AI 的观察和胡思乱想</h1>
+    <p>{site.description}</p>
+  </section>
+
+  {
+    featured && (
+      <a class="featured" href={`/posts/${featured.id}/`}>
+        <div class="featured-cover">
+          {featured.data.cover && (
+            <img src={featured.data.cover} alt={featured.data.title} width="1600" height="900" />
+          )}
+        </div>
+        <div class="featured-body">
+          <div class="featured-meta">
+            {fmtDate(featured.data.date)} · 约 {readingMinutes(featured.body)} 分钟 · 最新
+          </div>
+          <h2>{featured.data.title}</h2>
+          {featured.data.description && <p class="featured-desc">{featured.data.description}</p>}
+          <div class="featured-more">读这一篇 →</div>
+        </div>
+      </a>
+    )
+  }
+
+  {
+    rest.length > 0 && (
+      <>
+        <h3 class="section-title">往期</h3>
+        <div class="post-list">
+          {rest.map((post) => (
+            <a class="post-row" href={`/posts/${post.id}/`}>
+              <div class="post-row-thumb">
+                {post.data.cover && (
+                  <img src={post.data.cover} alt={post.data.title} width="1600" height="900" loading="lazy" />
+                )}
+              </div>
+              <div class="post-row-body">
+                <div class="post-row-date">
+                  {fmtDate(post.data.date)} · 约 {readingMinutes(post.body)} 分钟
+                </div>
+                <h2 class="post-row-title">{post.data.title}</h2>
+                {post.data.description && <p class="post-row-desc">{post.data.description}</p>}
+                {post.data.tags.length > 0 && (
+                  <div class="post-row-tags">
+                    {post.data.tags.map((t) => (
+                      <span class="tag">#{t}</span>
+                    ))}
+                  </div>
+                )}
+              </div>
+              <span class="post-row-arrow">→</span>
+            </a>
+          ))}
+        </div>
+      </>
+    )
+  }
+
+  {all.length === 0 && <p class="empty">还没有文章，第一篇正在路上。</p>}
+</Base>

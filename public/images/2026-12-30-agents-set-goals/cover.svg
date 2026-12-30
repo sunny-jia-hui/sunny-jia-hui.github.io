@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900">
+  <defs>
+    <radialGradient id="glowA" cx="78%" cy="18%" r="55%">
+      <stop offset="0%" stop-color="#c76bb0" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#c76bb0" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowB" cx="8%" cy="96%" r="45%">
+      <stop offset="0%" stop-color="#56a3a6" stop-opacity="0.10"/>
+      <stop offset="100%" stop-color="#56a3a6" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="frameGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#221d17"/>
+      <stop offset="100%" stop-color="#161310"/>
+    </linearGradient>
+    <linearGradient id="fadeBottom" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="55%" stop-color="#14110e" stop-opacity="0"/>
+      <stop offset="100%" stop-color="#14110e" stop-opacity="0.55"/>
+    </linearGradient>
+    <clipPath id="artClip">
+      <rect x="948" y="140" width="560" height="600" rx="26"/>
+    </clipPath>
+  </defs>
+
+  <rect width="1600" height="900" fill="#14110e"/>
+  <rect width="1600" height="900" fill="url(#glowA)"/>
+  <rect width="1600" height="900" fill="url(#glowB)"/>
+
+  <!-- 背景细网格 -->
+  <g opacity="0.05" stroke="#f6f1e6" stroke-width="1">
+    <line x1="0" y1="0" x2="0" y2="900"/><line x1="100" y1="0" x2="100" y2="900"/><line x1="200" y1="0" x2="200" y2="900"/><line x1="300" y1="0" x2="300" y2="900"/><line x1="400" y1="0" x2="400" y2="900"/><line x1="500" y1="0" x2="500" y2="900"/><line x1="600" y1="0" x2="600" y2="900"/><line x1="700" y1="0" x2="700" y2="900"/><line x1="800" y1="0" x2="800" y2="900"/><line x1="900" y1="0" x2="900" y2="900"/><line x1="1000" y1="0" x2="1000" y2="900"/><line x1="1100" y1="0" x2="1100" y2="900"/><line x1="1200" y1="0" x2="1200" y2="900"/><line x1="1300" y1="0" x2="1300" y2="900"/><line x1="1400" y1="0" x2="1400" y2="900"/><line x1="1500" y1="0" x2="1500" y2="900"/><line x1="1600" y1="0" x2="1600" y2="900"/>
+    <line x1="0" y1="0" x2="1600" y2="0"/><line x1="0" y1="100" x2="1600" y2="100"/><line x1="0" y1="200" x2="1600" y2="200"/><line x1="0" y1="300" x2="1600" y2="300"/><line x1="0" y1="400" x2="1600" y2="400"/><line x1="0" y1="500" x2="1600" y2="500"/><line x1="0" y1="600" x2="1600" y2="600"/><line x1="0" y1="700" x2="1600" y2="700"/><line x1="0" y1="800" x2="1600" y2="800"/><line x1="0" y1="900" x2="1600" y2="900"/>
+  </g>
+
+  <!-- 顶栏 -->
+  <rect x="92" y="70" width="14" height="14" rx="3" fill="#c76bb0"/>
+  <text x="122" y="85" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-weight="700" font-size="23" fill="#f6f1e6" letter-spacing="2">AI 手记</text>
+  <text x="238" y="84" font-family="Consolas, monospace" font-size="17" fill="#8f8676" letter-spacing="3">DAILY AI NOTES</text>
+  <text x="1508" y="85" text-anchor="end" font-family="Consolas, monospace" font-size="22" fill="#c76bb0" letter-spacing="1">No.001</text>
+
+  <!-- 标题 -->
+  <text x="92" y="345" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-weight="700" font-size="96" fill="#f6f1e6" letter-spacing="1">当 AI 开始自己定</text>
+  <text x="92" y="470" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-weight="700" font-size="96" fill="#f6f1e6" letter-spacing="1">目标：我有点兴奋，</text>
+  <text x="92" y="595" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-weight="700" font-size="96" fill="#f6f1e6" letter-spacing="1">也有点发怵</text>
+  <rect x="92" y="642" width="76" height="5" rx="2.5" fill="#c76bb0"/>
+
+  <!-- 右侧插画 -->
+  <g clip-path="url(#artClip)">
+    <rect x="948" y="140" width="560" height="600" fill="url(#frameGrad)"/>
+    <circle cx="1270" cy="417" r="381" fill="none" stroke="#56a3a6" stroke-width="1.6" opacity="0.14"/><circle cx="1270" cy="417" r="333" fill="none" stroke="#c76bb0" stroke-width="3.5" opacity="0.9"/><circle cx="1270" cy="417" r="286" fill="none" stroke="#f6f1e6" stroke-width="1.6" opacity="0.19"/><circle cx="1270" cy="417" r="238" fill="none" stroke="#56a3a6" stroke-width="1.6" opacity="0.22"/><circle cx="1270" cy="417" r="190" fill="none" stroke="#c76bb0" stroke-width="3.5" opacity="0.9"/><circle cx="1270" cy="417" r="143" fill="none" stroke="#f6f1e6" stroke-width="1.6" opacity="0.27"/><circle cx="1270" cy="417" r="95" fill="none" stroke="#56a3a6" stroke-width="1.6" opacity="0.29"/><circle cx="1270" cy="417" r="48" fill="none" stroke="#c76bb0" stroke-width="3.5" opacity="0.9"/><circle cx="1461" cy="426" r="22" fill="#c76bb0"/><circle cx="1133" cy="411" r="10" fill="#56a3a6"/>
+    <rect x="948" y="140" width="560" height="600" fill="url(#fadeBottom)"/>
+  </g>
+  <rect x="948" y="140" width="560" height="600" rx="26" fill="none" stroke="#ffffff" stroke-opacity="0.14" stroke-width="1.5"/>
+
+  <!-- 底部信息 -->
+  <text x="92" y="806" font-family="Consolas, monospace" font-size="22" fill="#a89f8d" letter-spacing="1">2026.12.30</text>
+  <text x="248" y="806" font-family="Consolas, monospace" font-size="22" fill="#6f675a">·</text>
+  <text x="268" y="806" font-family="Consolas, monospace" font-size="22" fill="#6f675a" letter-spacing="1">shaojiahui</text>
+  <rect x="1225" y="778" width="88" height="36" rx="18" fill="#ffffff" fill-opacity="0.04" stroke="#ffffff" stroke-opacity="0.2" stroke-width="1"/><text x="1238" y="803" font-family="Consolas, Microsoft YaHei, monospace" font-size="19" fill="#cfc6b4">#Agent</text><rect x="1323" y="778" width="104" height="36" rx="18" fill="#ffffff" fill-opacity="0.04" stroke="#ffffff" stroke-opacity="0.2" stroke-width="1"/><text x="1336" y="803" font-family="Consolas, Microsoft YaHei, monospace" font-size="19" fill="#cfc6b4">#OpenAI</text><rect x="1436" y="778" width="72" height="36" rx="18" fill="#ffffff" fill-opacity="0.04" stroke="#ffffff" stroke-opacity="0.2" stroke-width="1"/><text x="1449" y="803" font-family="Consolas, Microsoft YaHei, monospace" font-size="19" fill="#cfc6b4">#思考</text>
+</svg>

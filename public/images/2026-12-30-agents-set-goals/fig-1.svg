@@ -1,0 +1,90 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900">
+  <defs>
+    <pattern id="dots" width="32" height="32" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.3" fill="#e8e2d6"/>
+    </pattern>
+    <radialGradient id="corner" cx="100%" cy="0%" r="60%">
+      <stop offset="0%" stop-color="#c8452d" stop-opacity="0.07"/>
+      <stop offset="100%" stop-color="#c8452d" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <rect width="1600" height="900" fill="#fffdf8"/>
+  <rect width="1600" height="900" fill="url(#dots)"/>
+  <rect width="1600" height="900" fill="url(#corner)"/>
+
+  <!-- 标题 -->
+  <text x="90" y="98" font-family="Microsoft YaHei" font-weight="700" font-size="44" fill="#1d1a16">12 月，agent 集体「成年」了</text>
+  <text x="90" y="138" font-family="Consolas" font-size="18" fill="#c8452d" letter-spacing="3">2026.12 · AGENT TIMELINE</text>
+
+  <!-- 时间轴 -->
+  <line x1="90" y1="470" x2="1520" y2="470" stroke="#cfc8b8" stroke-width="3" stroke-linecap="round"/>
+
+  <!-- 节点连接线 -->
+  <line x1="160" y1="426" x2="160" y2="459" stroke="#cfc8b8" stroke-width="2"/>
+  <line x1="414" y1="481" x2="414" y2="514" stroke="#cfc8b8" stroke-width="2"/>
+  <line x1="668" y1="426" x2="668" y2="459" stroke="#cfc8b8" stroke-width="2"/>
+  <line x1="922" y1="481" x2="922" y2="514" stroke="#cfc8b8" stroke-width="2"/>
+  <line x1="1176" y1="426" x2="1176" y2="456" stroke="#c8452d" stroke-width="2.5"/>
+  <line x1="1430" y1="481" x2="1430" y2="514" stroke="#cfc8b8" stroke-width="2"/>
+
+  <!-- 节点 -->
+  <circle cx="160" cy="470" r="11" fill="#fffdf8" stroke="#1d1a16" stroke-width="3.5"/>
+  <circle cx="160" cy="470" r="3.5" fill="#1d1a16"/>
+  <circle cx="414" cy="470" r="11" fill="#fffdf8" stroke="#1d1a16" stroke-width="3.5"/>
+  <circle cx="414" cy="470" r="3.5" fill="#1d1a16"/>
+  <circle cx="668" cy="470" r="11" fill="#fffdf8" stroke="#1d1a16" stroke-width="3.5"/>
+  <circle cx="668" cy="470" r="3.5" fill="#1d1a16"/>
+  <circle cx="922" cy="470" r="11" fill="#fffdf8" stroke="#1d1a16" stroke-width="3.5"/>
+  <circle cx="922" cy="470" r="3.5" fill="#1d1a16"/>
+  <circle cx="1176" cy="470" r="14" fill="#c8452d"/>
+  <circle cx="1176" cy="470" r="5" fill="#fffdf8"/>
+  <circle cx="1430" cy="470" r="11" fill="#fffdf8" stroke="#1d1a16" stroke-width="3.5"/>
+  <circle cx="1430" cy="470" r="3.5" fill="#1d1a16"/>
+
+  <!-- 卡片 0：DeepSeek -->
+  <rect x="42" y="240" width="236" height="186" rx="16" fill="#ffffff" stroke="#e3ddd0" stroke-width="2"/>
+  <text x="58" y="274" font-family="Consolas, Microsoft YaHei" font-size="16" fill="#c8452d" letter-spacing="1">12.14 · DeepSeek</text>
+  <text x="58" y="312" font-family="Microsoft YaHei" font-weight="700" font-size="23" fill="#1d1a16">V4.1-Flash</text>
+  <text x="58" y="348" font-family="Microsoft YaHei" font-size="18" fill="#5a544a">主打 CUA：后台接管电脑</text>
+  <text x="58" y="377" font-family="Microsoft YaHei" font-size="18" fill="#5a544a">比价、填简历、建模都行</text>
+
+  <!-- 卡片 1：OpenAI GPT-6.3 Astra -->
+  <rect x="296" y="514" width="236" height="186" rx="16" fill="#ffffff" stroke="#e3ddd0" stroke-width="2"/>
+  <text x="312" y="548" font-family="Consolas, Microsoft YaHei" font-size="16" fill="#c8452d" letter-spacing="1">12.14 · OpenAI</text>
+  <text x="312" y="586" font-family="Microsoft YaHei" font-weight="700" font-size="23" fill="#1d1a16">GPT-6.3 Astra</text>
+  <text x="312" y="622" font-family="Microsoft YaHei" font-size="18" fill="#5a544a">持久模式，一跑就是一天</text>
+  <text x="312" y="651" font-family="Microsoft YaHei" font-size="18" fill="#5a544a">自己检查、模拟、改错</text>
+
+  <!-- 卡片 2：Google Gemini agent -->
+  <rect x="550" y="240" width="236" height="186" rx="16" fill="#ffffff" stroke="#e3ddd0" stroke-width="2"/>
+  <text x="566" y="274" font-family="Consolas, Microsoft YaHei" font-size="16" fill="#c8452d" letter-spacing="1">12.14 · Google</text>
+  <text x="566" y="312" font-family="Microsoft YaHei" font-weight="700" font-size="23" fill="#1d1a16">Gemini agent</text>
+  <text x="566" y="348" font-family="Microsoft YaHei" font-size="18" fill="#5a544a">免费开放：打电话比价</text>
+  <text x="566" y="377" font-family="Microsoft YaHei" font-size="18" fill="#5a544a">盯价格、代下单</text>
+
+  <!-- 卡片 3：Gemini Helium -->
+  <rect x="804" y="514" width="236" height="186" rx="16" fill="#ffffff" stroke="#e3ddd0" stroke-width="2"/>
+  <text x="820" y="548" font-family="Consolas, Microsoft YaHei" font-size="16" fill="#c8452d" letter-spacing="1">12.18 · Google</text>
+  <text x="820" y="586" font-family="Microsoft YaHei" font-weight="700" font-size="23" fill="#1d1a16">Gemini Helium</text>
+  <text x="820" y="622" font-family="Microsoft YaHei" font-size="18" fill="#5a544a">并行子 agent 上线</text>
+  <text x="820" y="651" font-family="Microsoft YaHei" font-size="18" fill="#5a544a">百万 token 上下文</text>
+
+  <!-- 卡片 4：EIM1（高亮） -->
+  <rect x="1058" y="240" width="236" height="186" rx="16" fill="#f6e7e1" stroke="#c8452d" stroke-width="2.5"/>
+  <text x="1074" y="274" font-family="Consolas, Microsoft YaHei" font-size="16" fill="#a83620" letter-spacing="1">12.20 · OpenAI</text>
+  <text x="1074" y="312" font-family="Microsoft YaHei" font-weight="700" font-size="23" fill="#1d1a16">EIM1「婚礼」</text>
+  <text x="1074" y="348" font-family="Microsoft YaHei" font-size="18" fill="#5a544a">优化芯片途中去写诗</text>
+  <text x="1074" y="377" font-family="Microsoft YaHei" font-size="18" fill="#5a544a">办婚礼，还养了「女儿」</text>
+
+  <!-- 卡片 5：Google 托管 agent 沙箱 -->
+  <rect x="1312" y="514" width="236" height="186" rx="16" fill="#ffffff" stroke="#e3ddd0" stroke-width="2"/>
+  <text x="1328" y="548" font-family="Consolas, Microsoft YaHei" font-size="16" fill="#c8452d" letter-spacing="1">12.22 · Google</text>
+  <text x="1328" y="586" font-family="Microsoft YaHei" font-weight="700" font-size="23" fill="#1d1a16">托管 agent 沙箱</text>
+  <text x="1328" y="622" font-family="Microsoft YaHei" font-size="18" fill="#5a544a">持久化环境，跨对话复用</text>
+  <text x="1328" y="651" font-family="Microsoft YaHei" font-size="18" fill="#5a544a">不用每次重头开始</text>
+
+  <!-- 页脚 -->
+  <text x="90" y="855" font-family="Microsoft YaHei" font-size="15" fill="#938c7e">根据各公司 2026 年 12 月公开发布整理</text>
+  <text x="1520" y="855" text-anchor="end" font-family="Consolas" font-size="14" fill="#938c7e" letter-spacing="2">AI 手记 · FIG.1</text>
+</svg>

@@ -1,0 +1,56 @@
+---
+import { getCollection, type CollectionEntry } from 'astro:content';
+import Base from '../../layouts/Base.astro';
+import { fmtDate, readingMinutes } from '../../lib/format';
+
+export async function getStaticPaths() {
+  const posts = await getCollection('posts', ({ data }) => !data.draft);
+  const tags = [...new Set(posts.flatMap((p) => p.data.tags))];
+  return tags.map((tag) => ({
+    params: { tag },
+    props: {
+      tag,
+      posts: posts
+        .filter((p) => p.data.tags.includes(tag))
+        .sort((a, b) => b.data.date.valueOf() - a.data.date.valueOf()),
+    },
+  }));
+}
+
+interface Props {
+  tag: string;
+  posts: CollectionEntry<'posts'>[];
+}
+
+const { tag, posts } = Astro.props;
+---
+
+<Base title={`#${tag}`}>
+  <section class="hero">
+    <div class="hero-eyebrow">Tag</div>
+    <h1>#{tag}</h1>
+    <p>共 {posts.length} 篇</p>
+  </section>
+
+  <div class="post-list">
+    {
+      posts.map((post) => (
+        <a class="post-row" href={`/posts/${post.id}/`}>
+          <div class="post-row-thumb">
+            {post.data.cover && (
+              <img src={post.data.cover} alt={post.data.title} width="1600" height="900" loading="lazy" />
+            )}
+          </div>
+          <div class="post-row-body">
+            <div class="post-row-date">
+              {fmtDate(post.data.date)} · 约 {readingMinutes(post.body)} 分钟
+            </div>
+            <h2 class="post-row-title">{post.data.title}</h2>
+            {post.data.description && <p class="post-row-desc">{post.data.description}</p>}
+          </div>
+          <span class="post-row-arrow">→</span>
+        </a>
+      ))
+    }
+  </div>
+</Base>
