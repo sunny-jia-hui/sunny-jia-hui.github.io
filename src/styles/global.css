@@ -18,8 +18,26 @@
   --font-mono: "JetBrains Mono", "Cascadia Mono", Consolas, "SFMono-Regular", Menlo, monospace;
 }
 
+/* 夜间配色：手动切换（data-theme="dark"）优先；
+   没指定时（无 JS 或没点过）跟随系统 prefers-color-scheme */
+:root[data-theme="dark"] {
+  color-scheme: dark;
+  --bg: #161411;
+  --panel: #1e1b17;
+  --ink: #ece7dd;
+  --ink-2: #b5ae9f;
+  --ink-3: #817a6c;
+  --line: #2e2a24;
+  --line-strong: #403b32;
+  --accent: #e06a4f;
+  --accent-ink: #f08a72;
+  --accent-wash: #38231c;
+  --shadow: 0 1px 2px rgba(0, 0, 0, 0.4), 0 10px 30px -18px rgba(0, 0, 0, 0.8);
+}
+
 @media (prefers-color-scheme: dark) {
-  :root {
+  :root:not([data-theme="light"]) {
+    color-scheme: dark;
     --bg: #161411;
     --panel: #1e1b17;
     --ink: #ece7dd;
@@ -128,6 +146,12 @@ img {
   letter-spacing: 0.02em;
 }
 
+.topbar-right {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+}
+
 .topbar nav {
   display: flex;
   gap: 24px;
@@ -141,6 +165,49 @@ img {
 
 .topbar nav a:hover {
   color: var(--accent);
+}
+
+.theme-toggle {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 34px;
+  height: 34px;
+  padding: 0;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  background: transparent;
+  color: var(--ink-2);
+  cursor: pointer;
+  transition: border-color 0.15s, color 0.15s;
+}
+
+.theme-toggle:hover {
+  border-color: var(--accent);
+  color: var(--accent);
+}
+
+.theme-toggle svg {
+  width: 16px;
+  height: 16px;
+}
+
+/* 亮色显示月亮（点了切夜间），暗色显示太阳 */
+.theme-toggle .icon-sun {
+  display: none;
+}
+
+:root[data-theme="dark"] .theme-toggle .icon-sun {
+  display: block;
+}
+
+:root[data-theme="dark"] .theme-toggle .icon-moon {
+  display: none;
+}
+
+/* 无 JS 时藏掉按钮（此时配色跟随系统） */
+html:not([data-theme]) .theme-toggle {
+  display: none;
 }
 
 main {
@@ -729,6 +796,14 @@ main {
 
   .post-nav .next {
     text-align: left;
+  }
+
+  .topbar-right {
+    gap: 12px;
+  }
+
+  .topbar nav {
+    gap: 16px;
   }
 
   .prose {
