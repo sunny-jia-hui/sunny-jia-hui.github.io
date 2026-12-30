@@ -1,4 +1,4 @@
-# 每日博客任务的实际执行脚本（由 Windows 计划任务调用，也可手动运行）
+﻿# 每日博客任务的实际执行脚本（由 Windows 计划任务调用，也可手动运行）
 # 用法：powershell -ExecutionPolicy Bypass -File scripts\run-daily.ps1 [-Prompt "..."]
 param(
   [string]$Prompt = "读取并严格执行 .claude/commands/daily-post.md 的完整流程，完成今天的每日 AI 博客（选题、写正文、画配图、构建验证、更新 topics.md）。"

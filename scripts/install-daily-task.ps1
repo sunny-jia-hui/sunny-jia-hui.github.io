@@ -1,4 +1,4 @@
-# 注册 / 卸载 Windows 每日计划任务（用 Claude Code 自动写博客）
+﻿# 注册 / 卸载 Windows 每日计划任务（用 Claude Code 自动写博客）
 #
 # 安装（每天 21:30 自动写一篇）：
 #   powershell -ExecutionPolicy Bypass -File scripts\install-daily-task.ps1
