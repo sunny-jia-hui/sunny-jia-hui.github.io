@@ -613,6 +613,89 @@ main {
   color: var(--ink-2);
 }
 
+.page h2 {
+  font-family: var(--font-serif);
+  font-size: 22px;
+  margin: 36px 0 8px;
+}
+
+/* ---------- 订阅页 ---------- */
+.subscribe-box {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  flex-wrap: wrap;
+  background: var(--panel);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  padding: 16px 18px;
+  margin: 22px 0;
+}
+
+.subscribe-label {
+  width: 100%;
+  font-family: var(--font-mono);
+  font-size: 12px;
+  color: var(--ink-3);
+  letter-spacing: 0.06em;
+}
+
+.subscribe-box code {
+  font-family: var(--font-mono);
+  font-size: 14px;
+  color: var(--accent);
+  word-break: break-all;
+  flex: 1;
+  min-width: 240px;
+}
+
+#copy-btn {
+  font: inherit;
+  font-size: 13px;
+  padding: 7px 14px;
+  border-radius: 8px;
+  border: 1px solid var(--line-strong);
+  background: var(--bg);
+  color: var(--ink);
+  cursor: pointer;
+  transition: border-color 0.15s, color 0.15s;
+}
+
+#copy-btn:hover {
+  border-color: var(--accent);
+  color: var(--accent);
+}
+
+.subscribe-list {
+  list-style: none;
+  padding: 0;
+  margin: 14px 0;
+  border-top: 1px solid var(--line);
+}
+
+.subscribe-list li {
+  display: flex;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 12px 2px;
+  border-bottom: 1px solid var(--line);
+}
+
+.subscribe-list a {
+  color: var(--ink);
+}
+
+.subscribe-list a:hover {
+  color: var(--accent);
+}
+
+.subscribe-list span {
+  font-family: var(--font-mono);
+  font-size: 12px;
+  color: var(--ink-3);
+  white-space: nowrap;
+}
+
 /* ---------- 响应式 ---------- */
 @media (max-width: 760px) {
   main {

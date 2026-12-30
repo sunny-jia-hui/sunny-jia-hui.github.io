@@ -6,7 +6,7 @@ const esc = (s: string) =>
   s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
 
 export const GET: APIRoute = async ({ site: astroSite }) => {
-  const base = astroSite ?? new URL('https://shaojiahui.github.io');
+  const base = astroSite ?? new URL('https://sunny-jia-hui.github.io');
   const posts = (await getCollection('posts', ({ data }) => !data.draft)).sort(
     (a, b) => b.data.date.valueOf() - a.data.date.valueOf(),
   );

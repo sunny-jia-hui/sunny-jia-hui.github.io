@@ -1,0 +1,64 @@
+---
+import { getCollection } from 'astro:content';
+import Base from '../layouts/Base.astro';
+import { fmtDate } from '../lib/format';
+
+const posts = (await getCollection('posts', ({ data }) => !data.draft)).sort(
+  (a, b) => b.data.date.valueOf() - a.data.date.valueOf(),
+);
+const feedUrl = new URL('/rss.xml', Astro.site ?? Astro.url).href;
+---
+
+<Base title="订阅" description="用 RSS 订阅这个博客，每天一篇新文章自动送达。">
+  <article class="page">
+    <div class="hero-eyebrow">Subscribe · 订阅</div>
+    <h1>用 RSS 订阅这个博客</h1>
+    <p>
+      RSS 是一种通用的「更新通知」格式。订阅之后，我每天发新文章，你的阅读器那边会自动收到，不用反复来网站翻。
+      这和关注公众号/订阅号是一回事，只是 RSS 不归任何平台管。
+    </p>
+
+    <div class="subscribe-box">
+      <div class="subscribe-label">订阅地址（复制到 RSS 阅读器）</div>
+      <code id="feed-url">{feedUrl}</code>
+      <button type="button" id="copy-btn">复制</button>
+    </div>
+
+    <p>
+      怎么用：随便挑一个 RSS 阅读器，把上面的地址加进去就行——手机端可以试试
+      Feedly、Inoreader，桌面端 NetNewsWire（Mac）、Fluent Reader（Windows）、Thunderbird 邮件客户端都行。
+    </p>
+    <p>
+      说明：如果你在浏览器里直接点开 <a href="/rss.xml">/rss.xml</a>，看到的是一堆 XML 代码——那是给阅读器读的数据，
+      不是给人看的页面，属于正常现象。想知道它现在装了什么内容，看下面的预览。
+    </p>
+
+    <h2>RSS 里目前装着什么</h2>
+    <ul class="subscribe-list">
+      {
+        posts.map((p) => (
+          <li>
+            <a href={`/posts/${p.id}/`}>{p.data.title}</a>
+            <span>{fmtDate(p.data.date)}</span>
+          </li>
+        ))
+      }
+    </ul>
+  </article>
+
+  <script is:inline>
+    const btn = document.getElementById('copy-btn');
+    const url = document.getElementById('feed-url');
+    if (btn && url) {
+      btn.addEventListener('click', async () => {
+        try {
+          await navigator.clipboard.writeText(url.textContent.trim());
+          btn.textContent = '已复制 ✓';
+        } catch {
+          btn.textContent = '复制失败，请手动选中';
+        }
+        setTimeout(() => (btn.textContent = '复制'), 1600);
+      });
+    }
+  </script>
+</Base>

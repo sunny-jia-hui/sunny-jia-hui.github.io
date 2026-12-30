@@ -56,8 +56,8 @@ topics.md                 选题库
 
 ## 上线：GitHub Pages
 
-1. 确认 `astro.config.mjs` 里的 `site` 是 `https://<你的GitHub用户名>.github.io`（目前按 `shaojiahui` 填的）。
-2. 在 GitHub 新建 **Public** 仓库，名字叫 `<你的GitHub用户名>.github.io`（例如 `shaojiahui.github.io`）。
+1. 确认 `astro.config.mjs` 里的 `site` 是 `https://<你的GitHub用户名>.github.io`（目前按 `sunny-jia-hui` 填的）。
+2. 在 GitHub 新建 **Public** 仓库，名字叫 `<你的GitHub用户名>.github.io`（例如 `sunny-jia-hui.github.io`）。
 3. 本地推送：
 
    ```bash
