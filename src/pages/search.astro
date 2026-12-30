@@ -1,0 +1,26 @@
+---
+import Base from '../layouts/Base.astro';
+---
+
+<Base title="搜索" description="搜索站内文章。">
+  <link rel="stylesheet" href="/pagefind/pagefind-ui.css" slot="head" />
+  <article class="page">
+    <div class="hero-eyebrow">Search</div>
+    <h1>搜索</h1>
+    <p>搜标题和正文。索引在构建时生成，纯静态，不联网。</p>
+    <div id="search"></div>
+  </article>
+
+  <script is:inline src="/pagefind/pagefind-ui.js"></script>
+  <script is:inline>
+    window.addEventListener('DOMContentLoaded', function () {
+      if (window.PagefindUI) {
+        new window.PagefindUI({
+          element: '#search',
+          showImages: false,
+          showSubResults: true,
+        });
+      }
+    });
+  </script>
+</Base>

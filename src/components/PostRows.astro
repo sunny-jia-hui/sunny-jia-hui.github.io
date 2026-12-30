@@ -1,0 +1,39 @@
+---
+import type { CollectionEntry } from 'astro:content';
+import { fmtDate, readingMinutes } from '../lib/format';
+
+interface Props {
+  posts: CollectionEntry<'posts'>[];
+}
+
+const { posts } = Astro.props;
+---
+
+<div class="post-list">
+  {
+    posts.map((post) => (
+      <a class="post-row" href={`/posts/${post.id}/`}>
+        <div class="post-row-thumb">
+          {post.data.cover && (
+            <img src={post.data.cover} alt={post.data.title} width="1600" height="900" loading="lazy" />
+          )}
+        </div>
+        <div class="post-row-body">
+          <div class="post-row-date">
+            {fmtDate(post.data.date)} · 约 {readingMinutes(post.body)} 分钟
+          </div>
+          <h2 class="post-row-title">{post.data.title}</h2>
+          {post.data.description && <p class="post-row-desc">{post.data.description}</p>}
+          {post.data.tags.length > 0 && (
+            <div class="post-row-tags">
+              {post.data.tags.map((t) => (
+                <span class="tag">#{t}</span>
+              ))}
+            </div>
+          )}
+        </div>
+        <span class="post-row-arrow">→</span>
+      </a>
+    ))
+  }
+</div>

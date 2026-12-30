@@ -1,0 +1,54 @@
+---
+import { giscus } from '../data/comments';
+
+const enabled = Boolean(giscus.repo && giscus.repoId && giscus.categoryId);
+---
+
+{
+  enabled && (
+    <section class="comments" data-pagefind-ignore aria-label="评论">
+      <h2 class="comments-title">评论</h2>
+      <div class="giscus" />
+      <script
+        is:inline
+        define:vars={{
+          repo: giscus.repo,
+          repoId: giscus.repoId,
+          category: giscus.category,
+          categoryId: giscus.categoryId,
+        }}
+      >
+        (function () {
+          function theme() {
+            return document.documentElement.dataset.theme === 'dark' ? 'dark' : 'light';
+          }
+          var s = document.createElement('script');
+          s.src = 'https://giscus.app/client.js';
+          s.async = true;
+          s.crossOrigin = 'anonymous';
+          s.setAttribute('data-repo', repo);
+          s.setAttribute('data-repo-id', repoId);
+          s.setAttribute('data-category', category);
+          s.setAttribute('data-category-id', categoryId);
+          s.setAttribute('data-mapping', 'pathname');
+          s.setAttribute('data-strict', '0');
+          s.setAttribute('data-reactions-enabled', '1');
+          s.setAttribute('data-emit-metadata', '0');
+          s.setAttribute('data-input-position', 'top');
+          s.setAttribute('data-theme', theme());
+          s.setAttribute('data-lang', 'zh-CN');
+          s.setAttribute('data-loading', 'lazy');
+          document.querySelector('.giscus').appendChild(s);
+
+          // 站点切换夜间/日间时，评论区跟着换
+          new MutationObserver(function () {
+            var f = document.querySelector('iframe.giscus-frame');
+            if (f) {
+              f.contentWindow.postMessage({ giscus: { setConfig: { theme: theme() } } }, 'https://giscus.app');
+            }
+          }).observe(document.documentElement, { attributes: true, attributeFilter: ['data-theme'] });
+        })();
+      </script>
+    </section>
+  )
+}

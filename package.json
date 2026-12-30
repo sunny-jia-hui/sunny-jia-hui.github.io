@@ -5,7 +5,7 @@
   "private": true,
   "scripts": {
     "dev": "astro dev",
-    "build": "astro build",
+    "build": "astro build && pagefind --site dist",
     "preview": "astro preview",
     "post:new": "node scripts/new-post.mjs",
     "svg": "node scripts/render-svg.mjs"
@@ -13,5 +13,8 @@
   "dependencies": {
     "@resvg/resvg-js": "^2.6.2",
     "astro": "^7.5.5"
+  },
+  "devDependencies": {
+    "pagefind": "^1.6.0"
   }
 }

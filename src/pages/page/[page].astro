@@ -1,0 +1,42 @@
+---
+import { getCollection, type CollectionEntry } from 'astro:content';
+import Base from '../../layouts/Base.astro';
+import PostRows from '../../components/PostRows.astro';
+import { PAGE_SIZE } from '../../lib/pagination';
+
+export async function getStaticPaths() {
+  const all = (await getCollection('posts', ({ data }) => !data.draft)).sort(
+    (a, b) => b.data.date.valueOf() - a.data.date.valueOf(),
+  );
+  const lastPage = Math.ceil(all.length / PAGE_SIZE);
+  const paths = [];
+  for (let p = 2; p <= lastPage; p++) {
+    const start = (p - 1) * PAGE_SIZE;
+    paths.push({
+      params: { page: String(p) },
+      props: { posts: all.slice(start, start + PAGE_SIZE), current: p, lastPage },
+    });
+  }
+  return paths;
+}
+
+interface Props {
+  posts: CollectionEntry<'posts'>[];
+  current: number;
+  lastPage: number;
+}
+
+const { posts, current, lastPage } = Astro.props;
+const prevHref = current === 2 ? '/' : `/page/${current - 1}/`;
+const nextHref = current < lastPage ? `/page/${current + 1}/` : undefined;
+---
+
+<Base title={`往期 · 第 ${current} 页`}>
+  <h3 class="section-title">往期 · 第 {current} 页</h3>
+  <PostRows posts={posts} />
+  <nav class="pager" aria-label="分页">
+    <a href={prevHref}>← 更新</a>
+    <span class="pager-info">{current} / {lastPage}</span>
+    {nextHref ? <a href={nextHref}>更早 →</a> : <span />}
+  </nav>
+</Base>

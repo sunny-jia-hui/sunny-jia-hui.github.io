@@ -1,5 +1,6 @@
 import type { APIRoute } from 'astro';
 import { getCollection } from 'astro:content';
+import { PAGE_SIZE } from '../lib/pagination';
 
 export const GET: APIRoute = async ({ site }) => {
   const base = site ?? new URL('https://sunny-jia-hui.github.io');
@@ -11,6 +12,11 @@ export const GET: APIRoute = async ({ site }) => {
 
   const urls: { loc: string; lastmod?: string }[] = [
     { loc: new URL('/', base).href, lastmod: latest },
+    { loc: new URL('/archive/', base).href },
+    { loc: new URL('/search/', base).href },
+    ...Array.from({ length: Math.max(0, Math.ceil(posts.length / PAGE_SIZE) - 1) }, (_, i) => ({
+      loc: new URL(`/page/${i + 2}/`, base).href,
+    })),
     { loc: new URL('/about/', base).href },
     { loc: new URL('/subscribe/', base).href },
     ...posts.map((p) => ({

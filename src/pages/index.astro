@@ -1,13 +1,17 @@
 ---
 import { getCollection } from 'astro:content';
 import Base from '../layouts/Base.astro';
+import PostRows from '../components/PostRows.astro';
 import { site } from '../data/site';
 import { fmtDate, readingMinutes } from '../lib/format';
+import { PAGE_SIZE } from '../lib/pagination';
 
 const all = (await getCollection('posts', ({ data }) => !data.draft)).sort(
   (a, b) => b.data.date.valueOf() - a.data.date.valueOf(),
 );
-const [featured, ...rest] = all;
+const [featured, ...others] = all;
+const rest = others.slice(0, PAGE_SIZE - 1);
+const lastPage = Math.max(1, Math.ceil(all.length / PAGE_SIZE));
 ---
 
 <Base image={featured?.data.cover}>
@@ -41,33 +45,20 @@ const [featured, ...rest] = all;
     rest.length > 0 && (
       <>
         <h3 class="section-title">往期</h3>
-        <div class="post-list">
-          {rest.map((post) => (
-            <a class="post-row" href={`/posts/${post.id}/`}>
-              <div class="post-row-thumb">
-                {post.data.cover && (
-                  <img src={post.data.cover} alt={post.data.title} width="1600" height="900" loading="lazy" />
-                )}
-              </div>
-              <div class="post-row-body">
-                <div class="post-row-date">
-                  {fmtDate(post.data.date)} · 约 {readingMinutes(post.body)} 分钟
-                </div>
-                <h2 class="post-row-title">{post.data.title}</h2>
-                {post.data.description && <p class="post-row-desc">{post.data.description}</p>}
-                {post.data.tags.length > 0 && (
-                  <div class="post-row-tags">
-                    {post.data.tags.map((t) => (
-                      <span class="tag">#{t}</span>
-                    ))}
-                  </div>
-                )}
-              </div>
-              <span class="post-row-arrow">→</span>
-            </a>
-          ))}
-        </div>
+        <PostRows posts={rest} />
       </>
+    )
+  }
+
+  {
+    lastPage > 1 && (
+      <nav class="pager" aria-label="分页">
+        <span />
+        <span class="pager-info">
+          1 / {lastPage}
+        </span>
+        <a href="/page/2/">更早 →</a>
+      </nav>
     )
   }
 

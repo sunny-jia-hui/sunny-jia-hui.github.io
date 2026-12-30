@@ -1,6 +1,7 @@
 ---
 import { getCollection, render, type CollectionEntry } from 'astro:content';
 import Base from '../../layouts/Base.astro';
+import Comments from '../../components/Comments.astro';
 import { site } from '../../data/site';
 import { fmtDate, readingMinutes } from '../../lib/format';
 
@@ -40,7 +41,7 @@ const ld = {
 
 <Base title={title} description={description} image={cover} type="article">
   <script is:inline slot="head" type="application/ld+json" set:html={JSON.stringify(ld)} />
-  <article class="post">
+  <article class="post" data-pagefind-body>
     <header class="post-header">
       <div class="post-meta">
         <span>{fmtDate(date)}</span>
@@ -67,7 +68,7 @@ const ld = {
       <span>— 完 —</span>
     </div>
 
-    <nav class="post-nav">
+    <nav class="post-nav" data-pagefind-ignore>
       {
         older ? (
           <a href={`/posts/${older.id}/`}>
@@ -89,5 +90,7 @@ const ld = {
         )
       }
     </nav>
+
+    <Comments />
   </article>
 </Base>

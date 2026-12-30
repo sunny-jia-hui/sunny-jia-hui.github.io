@@ -70,9 +70,15 @@ topics.md                 选题库
 
 之后每次 `git push`（包括每天写完博客 `git add -A && git commit && git push`）都会自动构建上线。
 
-已自带：RSS（`/rss.xml`）、sitemap（`/sitemap.xml`）、robots.txt、404 页、分享卡片（og:image）、canonical、BlogPosting 结构化数据。
+已自带：RSS（`/rss.xml`）、sitemap（`/sitemap.xml`）、robots.txt、404 页、分享卡片（og:image）、canonical、BlogPosting 结构化数据、夜间模式切换、按月归档页（`/archive/`，首页每页 10 篇自动分页）。
+
+## 站内功能与配置
+
+- **站内搜索**：Pagefind，`npm run build` 时自动构建索引到 `dist/pagefind/`，入口是顶栏的放大镜（`/search/`）。只索引文章正文。`npm run dev` 下没有索引，要看搜索效果用 `npm run build && npm run preview`。
+- **评论（Giscus）**：配置在 `src/data/comments.ts`。启用步骤：① 仓库 Settings → Features 勾选 Discussions；② 到 https://github.com/apps/giscus 安装并授权到该仓库；③ 打开 https://giscus.app 填仓库名，拿到 `categoryId` 填进 `src/data/comments.ts`（`repo`/`repoId` 已填好）。`categoryId` 为空时不渲染评论区。
+- **访问统计（GoatCounter）**：到 https://www.goatcounter.com 注册（免费、无 cookie），把站点代号填到 `src/data/site.ts` 的 `goatcounter` 字段即可生效；留空不加载。
 
 上线前想改的：
 
-- `src/data/site.ts`：站点名 / 作者名 / 简介
+- `src/data/site.ts`：站点名 / 作者名 / 简介 / goatcounter
 - `src/pages/about.astro`：关于页正文
