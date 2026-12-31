@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900">
+  <rect x="0" y="0" width="1600" height="900" fill="#fffdf8" />
+
+  <!-- 标题 -->
+  <text x="80" y="96" font-family="Microsoft YaHei" font-size="44" font-weight="bold" fill="#1d1a16">我的用法定律：循环交给便宜档，拍板留给贵的</text>
+  <text x="80" y="146" font-family="Microsoft YaHei" font-size="24" fill="#5a544a">以 Hy4.1 Flash 为例：2026 年 12 月 24 日开放权重，腾讯混元</text>
+
+  <!-- 左卡片：日常循环 -->
+  <rect x="80" y="210" width="310" height="460" rx="18" fill="#f0f7f6" stroke="#4fa3a0" stroke-width="3" />
+  <text x="108" y="266" font-family="Microsoft YaHei" font-size="32" font-weight="bold" fill="#1d1a16">日常循环</text>
+  <text x="108" y="322" font-family="Microsoft YaHei" font-size="24" fill="#4a443b">几十轮 tool call</text>
+  <text x="108" y="374" font-family="Microsoft YaHei" font-size="24" fill="#4a443b">每轮都带着</text>
+  <text x="108" y="426" font-family="Microsoft YaHei" font-size="24" fill="#4a443b">几万 token 上下文</text>
+  <text x="108" y="478" font-family="Microsoft YaHei" font-size="24" fill="#4a443b">大头花在</text>
+  <text x="108" y="530" font-family="Microsoft YaHei" font-size="24" fill="#4a443b">输入和缓存命中</text>
+  <text x="108" y="608" font-family="Microsoft YaHei" font-size="26" font-weight="bold" fill="#4fa3a0">交给便宜档</text>
+
+  <!-- 中卡片：Flash 档 -->
+  <rect x="490" y="210" width="540" height="460" rx="18" fill="#fbf0ea" stroke="#c8452d" stroke-width="3" />
+  <text x="520" y="266" font-family="Microsoft YaHei" font-size="28" font-weight="bold" fill="#c8452d">Flash 档 · 以 Hy4.1 Flash 为例</text>
+  <text x="520" y="326" font-family="Microsoft YaHei" font-size="25" fill="#1d1a16">总参数 220B，每 token 激活约 12B</text>
+  <text x="520" y="380" font-family="Microsoft YaHei" font-size="25" fill="#1d1a16">上下文 1M，支持文本 + 图片输入</text>
+  <text x="520" y="434" font-family="Microsoft YaHei" font-size="25" fill="#1d1a16">输入 ¥0.5 / 百万 token</text>
+  <text x="520" y="488" font-family="Microsoft YaHei" font-size="25" fill="#1d1a16">输出 ¥2 / 百万 token</text>
+  <text x="520" y="542" font-family="Microsoft YaHei" font-size="25" fill="#1d1a16">缓存命中 ¥0.02 / 百万 token</text>
+  <line x1="520" y1="574" x2="1000" y2="574" stroke="#e3ddd0" stroke-width="2" />
+  <text x="520" y="618" font-family="Microsoft YaHei" font-size="22" fill="#5a544a">官方自评：OSWorld 2.1 成功率 74.9%</text>
+
+  <!-- 右卡片：旗舰档 -->
+  <rect x="1130" y="210" width="390" height="460" rx="18" fill="#fdf6e9" stroke="#e9a23b" stroke-width="3" />
+  <text x="1160" y="266" font-family="Microsoft YaHei" font-size="32" font-weight="bold" fill="#1d1a16">旗舰档</text>
+  <text x="1160" y="326" font-family="Microsoft YaHei" font-size="24" fill="#4a443b">卡住了、拿不准</text>
+  <text x="1160" y="378" font-family="Microsoft YaHei" font-size="24" fill="#4a443b">才切到最贵的模型</text>
+  <text x="1160" y="430" font-family="Microsoft YaHei" font-size="24" fill="#4a443b">一个月换不了几次</text>
+  <text x="1160" y="482" font-family="Microsoft YaHei" font-size="24" fill="#4a443b">结论写回日志</text>
+  <text x="1160" y="534" font-family="Microsoft YaHei" font-size="24" fill="#4a443b">下一轮回到循环</text>
+  <text x="1160" y="608" font-family="Microsoft YaHei" font-size="26" font-weight="bold" fill="#e9a23b">只用来拍板</text>
+
+  <!-- 箭头：左 → 中 -->
+  <line x1="398" y1="440" x2="486" y2="440" stroke="#5a544a" stroke-width="4" />
+  <polygon points="484,431 504,440 484,449" fill="#5a544a" />
+  <text x="440" y="420" text-anchor="middle" font-family="Microsoft YaHei" font-size="18" fill="#5a544a">跑循环</text>
+
+  <!-- 箭头：中 → 右 -->
+  <line x1="1038" y1="440" x2="1126" y2="440" stroke="#5a544a" stroke-width="4" />
+  <polygon points="1124,431 1144,440 1124,449" fill="#5a544a" />
+  <text x="1080" y="420" text-anchor="middle" font-family="Microsoft YaHei" font-size="18" fill="#5a544a">卡住时升级</text>
+
+  <!-- 回环虚线：右 → 左 -->
+  <path d="M 1325 678 L 1325 760 L 235 760 L 235 690" fill="none" stroke="#5a544a" stroke-width="3" stroke-dasharray="12 9" />
+  <polygon points="235,676 227,694 243,694" fill="#5a544a" />
+  <text x="780" y="744" text-anchor="middle" font-family="Microsoft YaHei" font-size="22" fill="#5a544a">结论写回日志，下一轮回到循环</text>
+
+  <!-- 底部来源 -->
+  <text x="80" y="838" font-family="Microsoft YaHei" font-size="19" fill="#8a8478">数据来源：腾讯混元 Hy4.1 flash 发布信息（2026-12-24）；价格为官方人民币目录价。</text>
+</svg>
