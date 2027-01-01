@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900">
+  <rect x="0" y="0" width="1600" height="900" fill="#fffdf8" />
+
+  <!-- 标题 -->
+  <text x="80" y="96" font-family="Microsoft YaHei" font-size="44" font-weight="bold" fill="#1d1a16">同一天的两份训练账单</text>
+  <text x="80" y="146" font-family="Microsoft YaHei" font-size="23" fill="#5a544a">2026-12-31 · Grok 5（闭源）与 River-1-Base（开放权重）</text>
+
+  <!-- 左卡片：Grok 5 -->
+  <rect x="80" y="186" width="680" height="590" rx="18" fill="#fbf0ea" stroke="#c8452d" stroke-width="3" />
+  <text x="112" y="246" font-family="Microsoft YaHei" font-size="32" font-weight="bold" fill="#1d1a16">Grok 5 · SpaceXSI</text>
+  <text x="728" y="246" text-anchor="end" font-family="Microsoft YaHei" font-size="20" fill="#c8452d">闭源 · 测试版</text>
+  <line x1="112" y1="272" x2="728" y2="272" stroke="#e3ddd0" stroke-width="2" />
+
+  <text x="112" y="336" font-family="Microsoft YaHei" font-size="21" fill="#5a544a">参数</text>
+  <text x="236" y="336" font-family="Microsoft YaHei" font-size="26" fill="#1d1a16">1.8T · 循环 Transformer</text>
+
+  <text x="112" y="412" font-family="Microsoft YaHei" font-size="21" fill="#5a544a">训练数据</text>
+  <text x="236" y="412" font-family="Microsoft YaHei" font-size="26" fill="#1d1a16">100T token</text>
+
+  <text x="112" y="488" font-family="Microsoft YaHei" font-size="21" fill="#5a544a">算力</text>
+  <text x="236" y="488" font-family="Microsoft YaHei" font-size="26" fill="#1d1a16">220,000 块 GB300 · 11 天</text>
+
+  <text x="112" y="564" font-family="Microsoft YaHei" font-size="21" fill="#5a544a">成本</text>
+  <text x="236" y="564" font-family="Microsoft YaHei" font-size="26" fill="#1d1a16">未公布</text>
+
+  <text x="112" y="640" font-family="Microsoft YaHei" font-size="21" fill="#5a544a">评测</text>
+  <text x="236" y="640" font-family="Microsoft YaHei" font-size="26" fill="#1d1a16">AA 智能指数 60 · 第 4</text>
+
+  <text x="112" y="716" font-family="Microsoft YaHei" font-size="21" fill="#5a544a">状态</text>
+  <text x="236" y="716" font-family="Microsoft YaHei" font-size="26" fill="#1d1a16">500K 上下文 · $2 / $6 每百万</text>
+
+  <!-- 右卡片：River-1-Base -->
+  <rect x="840" y="186" width="680" height="590" rx="18" fill="#f0f7f6" stroke="#4fa3a0" stroke-width="3" />
+  <text x="872" y="246" font-family="Microsoft YaHei" font-size="32" font-weight="bold" fill="#1d1a16">River-1-Base · River</text>
+  <text x="1488" y="246" text-anchor="end" font-family="Microsoft YaHei" font-size="20" fill="#4fa3a0">开放权重 · base 模型</text>
+  <line x1="872" y1="272" x2="1488" y2="272" stroke="#e3ddd0" stroke-width="2" />
+
+  <text x="872" y="336" font-family="Microsoft YaHei" font-size="21" fill="#5a544a">参数</text>
+  <text x="996" y="336" font-family="Microsoft YaHei" font-size="26" fill="#1d1a16">2.66T MoE · 激活 52.8B</text>
+
+  <text x="872" y="412" font-family="Microsoft YaHei" font-size="21" fill="#5a544a">训练数据</text>
+  <text x="996" y="412" font-family="Microsoft YaHei" font-size="26" fill="#1d1a16">15.42T token · 1M 上下文</text>
+
+  <text x="872" y="488" font-family="Microsoft YaHei" font-size="21" fill="#5a544a">算力</text>
+  <text x="996" y="488" font-family="Microsoft YaHei" font-size="26" fill="#1d1a16">2,304 块 GB300 · 1.38M GPU·时</text>
+
+  <text x="872" y="564" font-family="Microsoft YaHei" font-size="21" fill="#5a544a">成本</text>
+  <text x="996" y="564" font-family="Microsoft YaHei" font-size="26" fill="#1d1a16">约 750 万美元（4 人 · 约 60 天）</text>
+
+  <text x="872" y="640" font-family="Microsoft YaHei" font-size="21" fill="#5a544a">评测</text>
+  <text x="996" y="640" font-family="Microsoft YaHei" font-size="26" fill="#1d1a16">暂无独立评测（自评 59.91%）</text>
+
+  <text x="872" y="716" font-family="Microsoft YaHei" font-size="21" fill="#5a544a">状态</text>
+  <text x="996" y="716" font-family="Microsoft YaHei" font-size="26" fill="#1d1a16">纯 base 模型 · 权重 5.32 TB</text>
+
+  <!-- 底部注释 -->
+  <text x="80" y="822" font-family="Microsoft YaHei" font-size="21" fill="#1d1a16">GPU 数量差约 95 倍（220,000 对 2,304）；Grok 5 从 12 月 12 日开训，11 天跑完。</text>
+  <text x="80" y="858" font-family="Microsoft YaHei" font-size="19" fill="#5a544a">数据来源：SpaceXSI 2026-12-31 发布信息、River-1-Base 模型卡；成本按 $5.45 / GPU·时估算。</text>
+</svg>

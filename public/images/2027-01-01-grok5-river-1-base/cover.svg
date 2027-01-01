@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900">
+  <defs>
+    <radialGradient id="glowA" cx="78%" cy="18%" r="55%">
+      <stop offset="0%" stop-color="#c76bb0" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#c76bb0" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowB" cx="8%" cy="96%" r="45%">
+      <stop offset="0%" stop-color="#56a3a6" stop-opacity="0.10"/>
+      <stop offset="100%" stop-color="#56a3a6" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="frameGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#221d17"/>
+      <stop offset="100%" stop-color="#161310"/>
+    </linearGradient>
+    <linearGradient id="fadeBottom" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="55%" stop-color="#14110e" stop-opacity="0"/>
+      <stop offset="100%" stop-color="#14110e" stop-opacity="0.55"/>
+    </linearGradient>
+    <clipPath id="artClip">
+      <rect x="948" y="140" width="560" height="600" rx="26"/>
+    </clipPath>
+  </defs>
+
+  <rect width="1600" height="900" fill="#14110e"/>
+  <rect width="1600" height="900" fill="url(#glowA)"/>
+  <rect width="1600" height="900" fill="url(#glowB)"/>
+
+  <!-- 背景细网格 -->
+  <g opacity="0.05" stroke="#f6f1e6" stroke-width="1">
+    <line x1="0" y1="0" x2="0" y2="900"/><line x1="100" y1="0" x2="100" y2="900"/><line x1="200" y1="0" x2="200" y2="900"/><line x1="300" y1="0" x2="300" y2="900"/><line x1="400" y1="0" x2="400" y2="900"/><line x1="500" y1="0" x2="500" y2="900"/><line x1="600" y1="0" x2="600" y2="900"/><line x1="700" y1="0" x2="700" y2="900"/><line x1="800" y1="0" x2="800" y2="900"/><line x1="900" y1="0" x2="900" y2="900"/><line x1="1000" y1="0" x2="1000" y2="900"/><line x1="1100" y1="0" x2="1100" y2="900"/><line x1="1200" y1="0" x2="1200" y2="900"/><line x1="1300" y1="0" x2="1300" y2="900"/><line x1="1400" y1="0" x2="1400" y2="900"/><line x1="1500" y1="0" x2="1500" y2="900"/><line x1="1600" y1="0" x2="1600" y2="900"/>
+    <line x1="0" y1="0" x2="1600" y2="0"/><line x1="0" y1="100" x2="1600" y2="100"/><line x1="0" y1="200" x2="1600" y2="200"/><line x1="0" y1="300" x2="1600" y2="300"/><line x1="0" y1="400" x2="1600" y2="400"/><line x1="0" y1="500" x2="1600" y2="500"/><line x1="0" y1="600" x2="1600" y2="600"/><line x1="0" y1="700" x2="1600" y2="700"/><line x1="0" y1="800" x2="1600" y2="800"/><line x1="0" y1="900" x2="1600" y2="900"/>
+  </g>
+
+  <!-- 顶栏 -->
+  <rect x="92" y="70" width="14" height="14" rx="3" fill="#c76bb0"/>
+  <text x="122" y="85" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-weight="700" font-size="23" fill="#f6f1e6" letter-spacing="2">AI 手记</text>
+  <text x="238" y="84" font-family="Consolas, monospace" font-size="17" fill="#8f8676" letter-spacing="3">DAILY AI NOTES</text>
+  <text x="1508" y="85" text-anchor="end" font-family="Consolas, monospace" font-size="22" fill="#c76bb0" letter-spacing="1">No.003</text>
+
+  <!-- 标题 -->
+  <text x="92" y="363" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-weight="700" font-size="80" fill="#f6f1e6" letter-spacing="1">Grok 5 和</text>
+  <text x="92" y="467" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-weight="700" font-size="80" fill="#f6f1e6" letter-spacing="1">River-1-Base：22</text>
+  <text x="92" y="571" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-weight="700" font-size="80" fill="#f6f1e6" letter-spacing="1">万块 GPU 对 4 个人</text>
+  <rect x="92" y="610" width="76" height="5" rx="2.5" fill="#c76bb0"/>
+
+  <!-- 右侧插画 -->
+  <g clip-path="url(#artClip)">
+    <rect x="948" y="140" width="560" height="600" fill="url(#frameGrad)"/>
+    <rect x="1021.6" y="420.3" width="25.2" height="257.7" rx="10" fill="#56a3a6" opacity="0.55"/><circle cx="1034.2" cy="398.3" r="3.5" fill="#f6f1e6" opacity="0.35"/><rect x="1070.1" y="230.2" width="25.2" height="447.8" rx="10" fill="#f6f1e6" opacity="0.16"/><circle cx="1082.7" cy="208.2" r="3.5" fill="#f6f1e6" opacity="0.35"/><rect x="1118.5" y="225.9" width="25.2" height="452.1" rx="10" fill="#f6f1e6" opacity="0.16"/><circle cx="1131.1" cy="203.9" r="3.5" fill="#f6f1e6" opacity="0.35"/><rect x="1167.0" y="482.0" width="25.2" height="196.0" rx="10" fill="#c76bb0" opacity="0.92"/><circle cx="1179.6" cy="460.0" r="7" fill="#56a3a6" opacity="0.95"/><rect x="1215.4" y="547.5" width="25.2" height="130.5" rx="10" fill="#c76bb0" opacity="0.92"/><circle cx="1228.0" cy="525.5" r="7" fill="#56a3a6" opacity="0.95"/><rect x="1263.8" y="250.5" width="25.2" height="427.5" rx="10" fill="#f6f1e6" opacity="0.16"/><circle cx="1276.4" cy="228.5" r="3.5" fill="#f6f1e6" opacity="0.35"/><rect x="1312.3" y="426.9" width="25.2" height="251.1" rx="10" fill="#56a3a6" opacity="0.55"/><circle cx="1324.9" cy="404.9" r="3.5" fill="#f6f1e6" opacity="0.35"/><rect x="1360.7" y="390.0" width="25.2" height="288.0" rx="10" fill="#c76bb0" opacity="0.92"/><circle cx="1373.3" cy="368.0" r="7" fill="#56a3a6" opacity="0.95"/><rect x="1409.2" y="457.3" width="25.2" height="220.7" rx="10" fill="#f6f1e6" opacity="0.16"/><circle cx="1421.8" cy="435.3" r="3.5" fill="#f6f1e6" opacity="0.35"/><line x1="994" y1="692" x2="1462" y2="692" stroke="#f6f1e6" stroke-width="1.5" opacity="0.3"/>
+    <rect x="948" y="140" width="560" height="600" fill="url(#fadeBottom)"/>
+  </g>
+  <rect x="948" y="140" width="560" height="600" rx="26" fill="none" stroke="#ffffff" stroke-opacity="0.14" stroke-width="1.5"/>
+
+  <!-- 底部信息 -->
+  <text x="92" y="806" font-family="Consolas, monospace" font-size="22" fill="#a89f8d" letter-spacing="1">2027.01.01</text>
+  <text x="248" y="806" font-family="Consolas, monospace" font-size="22" fill="#6f675a">·</text>
+  <text x="268" y="806" font-family="Consolas, monospace" font-size="22" fill="#6f675a" letter-spacing="1">shaojiahui</text>
+  <rect x="1190" y="778" width="78" height="36" rx="18" fill="#ffffff" fill-opacity="0.04" stroke="#ffffff" stroke-opacity="0.2" stroke-width="1"/><text x="1203" y="803" font-family="Consolas, Microsoft YaHei, monospace" font-size="19" fill="#cfc6b4">#Grok</text><rect x="1278" y="778" width="110" height="36" rx="18" fill="#ffffff" fill-opacity="0.04" stroke="#ffffff" stroke-opacity="0.2" stroke-width="1"/><text x="1291" y="803" font-family="Consolas, Microsoft YaHei, monospace" font-size="19" fill="#cfc6b4">#开源模型</text><rect x="1398" y="778" width="110" height="36" rx="18" fill="#ffffff" fill-opacity="0.04" stroke="#ffffff" stroke-opacity="0.2" stroke-width="1"/><text x="1411" y="803" font-family="Consolas, Microsoft YaHei, monospace" font-size="19" fill="#cfc6b4">#行业观察</text>
+</svg>

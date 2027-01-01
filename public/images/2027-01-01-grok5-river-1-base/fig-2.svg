@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900">
+  <rect x="0" y="0" width="1600" height="900" fill="#fffdf8" />
+
+  <!-- 标题 -->
+  <text x="80" y="92" font-family="Microsoft YaHei" font-size="44" font-weight="bold" fill="#1d1a16">Grok 5 的成绩单：自评登顶，独立榜第四</text>
+  <text x="80" y="140" font-family="Microsoft YaHei" font-size="22" fill="#5a544a">Artificial Analysis 智能指数（分）与 SpaceXSI 自评工程基准（%），统一按 0–100 画</text>
+
+  <!-- 图例 -->
+  <rect x="940" y="174" width="18" height="18" fill="#c8452d" />
+  <text x="966" y="191" font-family="Microsoft YaHei" font-size="20" fill="#1d1a16">Grok 5</text>
+  <rect x="1068" y="174" width="18" height="18" fill="#4fa3a0" />
+  <text x="1094" y="191" font-family="Microsoft YaHei" font-size="20" fill="#1d1a16">Claude Opus 5.6</text>
+  <rect x="1284" y="174" width="18" height="18" fill="#e9a23b" />
+  <text x="1310" y="191" font-family="Microsoft YaHei" font-size="20" fill="#1d1a16">GPT-6.3 Astra</text>
+
+  <!-- 网格线（0 / 25 / 50 / 75 / 100） -->
+  <line x1="390" y1="232" x2="390" y2="756" stroke="#c9c2b2" stroke-width="2" />
+  <line x1="662" y1="232" x2="662" y2="756" stroke="#e3ddd0" stroke-width="1.5" stroke-dasharray="6 8" />
+  <line x1="935" y1="232" x2="935" y2="756" stroke="#e3ddd0" stroke-width="1.5" stroke-dasharray="6 8" />
+  <line x1="1207" y1="232" x2="1207" y2="756" stroke="#e3ddd0" stroke-width="1.5" stroke-dasharray="6 8" />
+  <line x1="1480" y1="232" x2="1480" y2="756" stroke="#e3ddd0" stroke-width="1.5" stroke-dasharray="6 8" />
+
+  <!-- 刻度 -->
+  <text x="390" y="780" text-anchor="middle" font-family="Consolas" font-size="17" fill="#8a8478">0</text>
+  <text x="662" y="780" text-anchor="middle" font-family="Consolas" font-size="17" fill="#8a8478">25</text>
+  <text x="935" y="780" text-anchor="middle" font-family="Consolas" font-size="17" fill="#8a8478">50</text>
+  <text x="1207" y="780" text-anchor="middle" font-family="Consolas" font-size="17" fill="#8a8478">75</text>
+  <text x="1480" y="780" text-anchor="middle" font-family="Consolas" font-size="17" fill="#8a8478">100</text>
+
+  <!-- 分组 1：AA 智能指数 -->
+  <line x1="80" y1="232" x2="1520" y2="232" stroke="#e3ddd0" stroke-width="2" />
+  <text x="80" y="262" font-family="Microsoft YaHei" font-size="23" font-weight="bold" fill="#1d1a16">AA 智能指数（第三方独立评测，分）</text>
+  <text x="1520" y="262" text-anchor="end" font-family="Microsoft YaHei" font-size="20" fill="#c8452d">Grok 5 排第 4</text>
+  <rect x="390" y="274" width="654" height="22" rx="4" fill="#c8452d" />
+  <text x="1056" y="291" font-family="Consolas" font-size="20" fill="#1d1a16">60</text>
+  <rect x="390" y="302" width="709" height="22" rx="4" fill="#4fa3a0" />
+  <text x="1111" y="319" font-family="Consolas" font-size="20" fill="#1d1a16">65</text>
+  <rect x="390" y="330" width="665" height="22" rx="4" fill="#e9a23b" />
+  <text x="1067" y="347" font-family="Consolas" font-size="20" fill="#1d1a16">61</text>
+
+  <!-- 分组 2：TeslaBench -->
+  <line x1="80" y1="366" x2="1520" y2="366" stroke="#e3ddd0" stroke-width="2" />
+  <text x="80" y="396" font-family="Microsoft YaHei" font-size="23" font-weight="bold" fill="#1d1a16">TeslaBench（工程任务，SpaceXSI 自评）</text>
+  <text x="1520" y="396" text-anchor="end" font-family="Microsoft YaHei" font-size="20" fill="#5a544a">Grok 5 第 1</text>
+  <rect x="390" y="408" width="930" height="22" rx="4" fill="#c8452d" />
+  <text x="1332" y="425" font-family="Consolas" font-size="20" fill="#1d1a16">85.3%</text>
+  <rect x="390" y="436" width="901" height="22" rx="4" fill="#4fa3a0" />
+  <text x="1303" y="453" font-family="Consolas" font-size="20" fill="#1d1a16">82.7%</text>
+  <rect x="390" y="464" width="894" height="22" rx="4" fill="#e9a23b" />
+  <text x="1296" y="481" font-family="Consolas" font-size="20" fill="#1d1a16">82.0%</text>
+
+  <!-- 分组 3：CodeBench 4.1 -->
+  <line x1="80" y1="500" x2="1520" y2="500" stroke="#e3ddd0" stroke-width="2" />
+  <text x="80" y="530" font-family="Microsoft YaHei" font-size="23" font-weight="bold" fill="#1d1a16">CodeBench 4.1（编程，SpaceXSI 自评）</text>
+  <text x="1520" y="530" text-anchor="end" font-family="Microsoft YaHei" font-size="20" fill="#5a544a">与 Astra 基本持平</text>
+  <rect x="390" y="542" width="736" height="22" rx="4" fill="#c8452d" />
+  <text x="1138" y="559" font-family="Consolas" font-size="20" fill="#1d1a16">67.5%</text>
+  <rect x="390" y="570" width="697" height="22" rx="4" fill="#4fa3a0" />
+  <text x="1099" y="587" font-family="Consolas" font-size="20" fill="#1d1a16">63.9%</text>
+  <rect x="390" y="598" width="738" height="22" rx="4" fill="#e9a23b" />
+  <text x="1140" y="615" font-family="Consolas" font-size="20" fill="#1d1a16">67.7%</text>
+
+  <!-- 分组 4：HLE-Diamond -->
+  <line x1="80" y1="634" x2="1520" y2="634" stroke="#e3ddd0" stroke-width="2" />
+  <text x="80" y="664" font-family="Microsoft YaHei" font-size="23" font-weight="bold" fill="#1d1a16">HLE-Diamond（推理，SpaceXSI 自评）</text>
+  <text x="1520" y="664" text-anchor="end" font-family="Microsoft YaHei" font-size="20" fill="#c8452d">Grok 5 落后 15.7 个点</text>
+  <rect x="390" y="676" width="656" height="22" rx="4" fill="#c8452d" />
+  <text x="1058" y="693" font-family="Consolas" font-size="20" fill="#1d1a16">60.2%</text>
+  <rect x="390" y="704" width="827" height="22" rx="4" fill="#4fa3a0" />
+  <text x="1229" y="721" font-family="Consolas" font-size="20" fill="#1d1a16">75.9%</text>
+  <rect x="390" y="732" width="806" height="22" rx="4" fill="#e9a23b" />
+  <text x="1208" y="749" font-family="Consolas" font-size="20" fill="#1d1a16">73.9%</text>
+
+  <!-- 底部注释 -->
+  <text x="80" y="826" font-family="Microsoft YaHei" font-size="19" fill="#1d1a16">注：Terminal-Bench 4.1 上 Grok 5 为 67.7%，低于 Opus 5.6 的 73.7%；除 AA 指数外，分数均出自 SpaceXSI 发布图，未见独立验证。</text>
+  <text x="80" y="860" font-family="Microsoft YaHei" font-size="18" fill="#5a544a">数据来源：Artificial Analysis 智能指数 v5.1.1（Grok 4.7 为 34 分，Grok 5 为 60 分）；SpaceXSI 2026-12-31 发布信息。</text>
+</svg>
